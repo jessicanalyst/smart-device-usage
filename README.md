@@ -3,6 +3,7 @@ This is analysis of smart device fitness data to gain insights on how customers 
 Key Steps Taken
  * Data cleaning: The data was cleaned and dates was formatted using Excel
  * Data Analysis: Making use of pivot tables to find Average daily steps by weekday and avg sedentary minutes to track how smart device tracks steps by week day daily.
+   
  * Visualization: Created dashboards to show the relationship between daily steps and sedentary minutess by weekday
 
 
